@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="176" viewBox="0 0 410 176" role="img" aria-label="Languages in my repositories: JavaScript 37%, Python 32%, TypeScript 26%, CSS 3%, Other 2%" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="409" height="175" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="20" y="33" font-size="14" font-weight="600" fill="#f0f6fc">Languages in my repositories</text>
+  <rect x="20.0" y="54" width="133.9" height="28" rx="4.0" fill="#338ced"/>
+  <text x="29.0" y="72.5" font-size="12" font-weight="600" fill="#ffffff">37%</text>
+  <rect x="155.9" y="54" width="115.8" height="28" rx="4.0" fill="#e76624"/>
+  <text x="164.9" y="72.5" font-size="12" font-weight="600" fill="#ffffff">32%</text>
+  <rect x="273.8" y="54" width="94.1" height="28" rx="4.0" fill="#00a888"/>
+  <text x="282.8" y="72.5" font-size="12" font-weight="600" fill="#ffffff">26%</text>
+  <rect x="369.9" y="54" width="10.9" height="28" rx="4.0" fill="#d28e05"/>
+  <rect x="382.8" y="54" width="7.2" height="28" rx="3.6" fill="#6e7681"/>
+  <circle cx="25" cy="108" r="5" fill="#338ced"/>
+  <text x="37" y="112" font-size="12" fill="#9198a1">JavaScript</text>
+  <circle cx="151" cy="108" r="5" fill="#e76624"/>
+  <text x="163" y="112" font-size="12" fill="#9198a1">Python</text>
+  <circle cx="277" cy="108" r="5" fill="#00a888"/>
+  <text x="289" y="112" font-size="12" fill="#9198a1">TypeScript</text>
+  <circle cx="25" cy="136" r="5" fill="#d28e05"/>
+  <text x="37" y="140" font-size="12" fill="#9198a1">CSS 3%</text>
+  <circle cx="151" cy="136" r="5" fill="#6e7681"/>
+  <text x="163" y="140" font-size="12" fill="#9198a1">Other 2%</text>
+</svg>

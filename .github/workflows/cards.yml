@@ -1,0 +1,35 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cards/generate.mjs", ".github/workflows/cards.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw the cards
+        run: node cards/generate.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LANGUAGES_TOKEN: ${{ secrets.LANGUAGES_TOKEN }}
+      - name: Save them if they changed
+        run: |
+          git add cards/*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "cards: update"
+          git push
